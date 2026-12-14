@@ -14,7 +14,7 @@
     </url>
     <url>
         <loc>https://aifincalc.com/blog/</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -896,7 +896,7 @@
     </url>
     <url>
         <loc>https://aifincalc.com/blog/category/mortgage/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -1178,7 +1178,7 @@
     </url>
     <url>
         <loc>https://aifincalc.com/blog/article49/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -1376,6 +1376,12 @@
     </url>
     <url>
         <loc>https://aifincalc.com/data/provident-fund-base-cities-2026/</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://aifincalc.com/blog/article79/</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
